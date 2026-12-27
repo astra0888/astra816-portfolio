@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="image-header">
+
+        <img src="images/header.png" alt="ASTRA Website Header">
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#process">Process</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contacts</a>
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <section class="portfolio-page">
+
+            <!-- END BACKGROUND -->
+            <div class="end"></div>
+
+            <!-- CATEGORY BUTTONS -->
+            <div class="work-button">
+                <button onclick="('3d')">
+                    <img src="images/3dmodelbut.png" alt="3D Models">
+
+                <button onclick="('gui')">
+                    <img src="images/guibut.png" alt="GUI Designs">
+            </div>
+
+            <!-- LEFT: THUMBNAILS -->
+            <div class="gallery-thumbnails" id="gallery">
+
+                <img src="images/spear.png">
+
+                <img src="images/sword.png">
+
+                <img src="images/armor.png">
+
+                <img src="images/frog.png">
+
+            </div>
+
+            <!-- RIGHT: SELECTED ARTWORK -->
+            <div class="gallery-preview">
+
+                <img id="preview-image"
+                     src="images/spear.png"
+                     alt="Selected artwork">
+
+                <h2 id="preview-title">CRYOSPIRE</h2>
+
+                <p id="preview-description">
+                    Cryospire is a spear forged for Shattered World.
+                    It is crafted from Cold Iron and Cryo Crystal,
+                    combining a unique design with the power of ice.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
